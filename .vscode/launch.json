@@ -1,0 +1,79 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug: GPR (run_gpr)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_gpr.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "${workspaceFolder}/resources/3d_scans/Trincea Condotta Acquario 020326 0.25m_GB.xyz",
+                "--resolution",
+                "0.7",
+                "--max-train",
+                "10000",
+                "--out",
+                "${workspaceFolder}/output/gpr_debug"
+            ],
+            "justMyCode": false
+        },
+        {
+            "name": "Debug: Pipeline (main)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "${workspaceFolder}/resources/3d_scans/Trincea Condotta Acquario 020326 0.25m_GB.xyz",
+                "--resolution",
+                "1.0",
+                "--min-cells",
+                "40",
+                "--out",
+                "${workspaceFolder}/output/run"
+            ],
+            "justMyCode": false
+        },
+        {
+            "name": "Debug: Pipeline (main, no GPT)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "${workspaceFolder}/resources/3d_scans/Trincea Condotta Acquario 020326 0.25m_GB.xyz",
+                "--resolution",
+                "1.0",
+                "--min-cells",
+                "40",
+                "--out",
+                "${workspaceFolder}/output/run",
+                "--no-gpt"
+            ],
+            "justMyCode": false
+        },
+        {
+            "name": "Debug: Python current file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "Attach: debugpy (localhost:5678)",
+            "type": "debugpy",
+            "request": "attach",
+            "connect": {
+                "host": "localhost",
+                "port": 5678
+            },
+            "justMyCode": false
+        }
+    ]
+}

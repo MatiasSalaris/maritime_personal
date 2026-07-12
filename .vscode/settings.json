@@ -1,0 +1,32 @@
+{
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/koikoi/ros2_ws/build/pigmenta_simulation",
+        "/home/koikoi/ros2_ws/install/pigmenta_simulation/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/build/pigmenta_perception",
+        "/home/koikoi/ros2_ws/install/pigmenta_perception/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/build/pigmenta_motion",
+        "/home/koikoi/ros2_ws/install/pigmenta_motion/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/install/pigmenta_interfaces/local/lib/python3.10/dist-packages",
+        "/home/koikoi/ros2_ws/build/dsr_visualservoing",
+        "/home/koikoi/ros2_ws/install/dsr_visualservoing/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/build/dsr_tests",
+        "/home/koikoi/ros2_ws/install/dsr_tests/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/install/dsr_mujoco/local/lib/python3.10/dist-packages",
+        "/home/koikoi/ros2_ws/build/dsr_bringup2",
+        "/home/koikoi/ros2_ws/install/dsr_bringup2/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/install/dsr_msgs2/local/lib/python3.10/dist-packages",
+        "/home/koikoi/ros2_ws/build/dsr_example",
+        "/home/koikoi/ros2_ws/install/dsr_example/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/install/dsr_common2/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/build/pigmenta_simulation",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/install/pigmenta_simulation/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/build/pigmenta_perception",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/install/pigmenta_perception/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/build/pigmenta_motion",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/install/pigmenta_motion/lib/python3.10/site-packages",
+        "/home/koikoi/ros2_ws/src/pigmenta_ws/install/pigmenta_interfaces/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}
