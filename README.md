@@ -1,6 +1,8 @@
 # Seabed point-cloud anomaly detection
 
-GPR, MLS, PMF, and **PTD** (progressive TIN densification) pipelines for **rasterized** seabed XYZ (`x y z` in metres). Shared helpers live under `src/seabed/`; each method has code and a README under `models/<name>/`.
+The main pipeline (`main.py`) rasterizes a seabed point cloud, computes MLS residuals, clusters high-residual cells into discrete objects, renders multi-view images per object, and sends them to an LLM (GPT vision) for object-type labeling.
+
+`baselines/` holds alternate/earlier surface-fitting and segmentation methods (GPR, MLS, PMF, PTD, SAM2) kept for comparison — they only produce residual rasters or masks, not the full cluster→image→LLM pipeline. Shared helpers live under `src/seabed/`; each method has code and a README under `models/<name>/`.
 
 ## Environment (venv)
 
@@ -21,10 +23,16 @@ Install `torch` from the [official PyTorch instructions](https://pytorch.org/get
 ## Usage
 
 ```bash
-python run_pmf.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/pmf
-python run_gpr.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/gpr
-python run_mls.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/mls
-python run_ptd.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/ptd
+python main.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/run
+```
+
+Baseline comparisons:
+
+```bash
+python baselines/run_pmf.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/pmf
+python baselines/run_gpr.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/gpr
+python baselines/run_mls.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/mls
+python baselines/run_ptd.py resources/3d_scans/your_scan.xyz --resolution 1 --out output/ptd
 ```
 
 Each method’s options and caveats: **`models/pmf/README_PMF.md`**, **`models/gpr/README_GPR.md`**, **`models/mls/README_MLS.md`**, **`models/ptd/README_PTD.md`**.

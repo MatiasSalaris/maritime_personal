@@ -5,7 +5,7 @@
             "name": "Debug: GPR (run_gpr)",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/run_gpr.py",
+            "program": "${workspaceFolder}/baselines/run_gpr.py",
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal",
             "args": [
